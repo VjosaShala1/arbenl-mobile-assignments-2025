@@ -25,7 +25,7 @@
 19. Serverless Form Builder — (Submitted by Luela Krasniqi <luela.krasniqi@universitetiaab.com>) — Repo: https://github.com/LuelaKrasniqi/serverless-form-builder — Demo: https://serverless-form-builder.vercel.app
 20. API Gateway for Public Dataset Access — (Not submitted)
 21. Cloud Data Warehouse Mini Dashboard — (Not submitted)
-22. Object Storage Photo Archive — (Not submitted)
+22. Object Storage Photo Archive — 22. Object Storage Photo Archive — (Submitted by Vjosa Shala [vjosa.shala@universitetiaab.com](mailto:vjosa.shala@universitetiaab.com)) — Repo: https://github.com/vjosashala1/mcc-2026-photoarchive-vjosa-shala — Demo: N/A
 23. IoT Sensor Data Ingestion Pipeline — (Submitted by Vlera Murati <vlera.murati@universitetiaab.com>) — Repo: https://github.com/vlera-murati/StudyScan — Demo: https://student-notes-app-7de55.web.app/?assignment=AmQGpsb9OHuAKw4HlgLX
 24. Log Analytics Explorer — (Not submitted)
 25. Data Backup and Restore Portal — (Submitted by Visar Maloku <visar.maloku@universitetiaab.com>) — Repo: https://github.com/visarmaloku-lgtm/data-backup-restore-portal — Demo: https://data-backup-restore-portal.vercel.app
